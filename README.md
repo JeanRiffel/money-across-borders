@@ -1,5 +1,7 @@
 # Money Across Borders — Cross-Border Payment Platform
 
+![Cross-Border Payment Platform](docs/images/thumbnail.png)
+
 A **cross-border remittance platform** (multi-currency wallets, FX conversion, and international money
 transfer) designed to demonstrate **Clean Architecture,
 DDD, SOLID, ACID transactions, idempotency, and horizontal scalability** using a realistic fintech-inspired
